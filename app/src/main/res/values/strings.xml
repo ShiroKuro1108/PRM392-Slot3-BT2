@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Note Board</string>
+    <string name="toolbar_title">My Note Board</string>
+    <string name="hint_enter_note">Enter your note here...</string>
+    <string name="button_add">+ Add</string>
+    <string name="trash_bin_description">Trash bin for deleting notes</string>
+    <string name="note_deleted">Note deleted.</string>
+    <string name="undo">Undo</string>
+    <string name="note_restored">Note restored.</string>
+    <string name="theme_toggle_description">Toggle between light and dark theme</string>
+</resources>
